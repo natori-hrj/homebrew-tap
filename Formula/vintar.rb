@@ -1,7 +1,6 @@
 class Vintar < Formula
   desc "Local OpenAPI inventory and reviewed security verification CLI"
   homepage "https://github.com/natori-hrj/vintar"
-  version "0.7.3"
   license "Apache-2.0"
 
   on_macos do

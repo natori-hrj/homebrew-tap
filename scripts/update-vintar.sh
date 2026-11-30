@@ -51,7 +51,6 @@ cat >Formula/vintar.rb <<EOF
 class Vintar < Formula
   desc "Local OpenAPI inventory and reviewed security verification CLI"
   homepage "https://github.com/natori-hrj/vintar"
-  version "$version"
   license "Apache-2.0"
 
   on_macos do
