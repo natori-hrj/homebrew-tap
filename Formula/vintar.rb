@@ -5,21 +5,21 @@ class Vintar < Formula
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://github.com/natori-hrj/vintar/releases/download/v0.8.0/vintar_0.8.0_macOS-ARM64.tar.gz"
-      sha256 "a5ad366c4ccce350fad850fa2fd31d9028ded755da380d8fc60c083bd2ad40c6"
+      url "https://github.com/natori-hrj/vintar/releases/download/v0.9.0/vintar_0.9.0_macOS-ARM64.tar.gz"
+      sha256 "53cbd599ee767aa9e3e740539504349cc49e822374867b8db3e3c4f170f9afdd"
     else
-      url "https://github.com/natori-hrj/vintar/releases/download/v0.8.0/vintar_0.8.0_macOS-64bit.tar.gz"
-      sha256 "d241fb4b6a5d5f2eeb1cdb99b354d82ddca69ceb836f9ddfbdcde86323bdf0d4"
+      url "https://github.com/natori-hrj/vintar/releases/download/v0.9.0/vintar_0.9.0_macOS-64bit.tar.gz"
+      sha256 "d0087a6c405e90172f78946fd6e6539dd8e8baeaeb463f2f4b74d949552d2d1c"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://github.com/natori-hrj/vintar/releases/download/v0.8.0/vintar_0.8.0_Linux-ARM64.tar.gz"
-      sha256 "b7ec48e5ee4d0ee8280e657b26bdfb2f4b4e9cb2fbe52d6e92e64ec8104f218e"
+      url "https://github.com/natori-hrj/vintar/releases/download/v0.9.0/vintar_0.9.0_Linux-ARM64.tar.gz"
+      sha256 "99b27fd3beb6def6fed2740e1d85de4c8bfaf4d5523993c367c0023cb75208e0"
     else
-      url "https://github.com/natori-hrj/vintar/releases/download/v0.8.0/vintar_0.8.0_Linux-64bit.tar.gz"
-      sha256 "64e7c7778897d6bb562cbfbea28315bba73593ccb98fefaf3637d71e0e7a45a4"
+      url "https://github.com/natori-hrj/vintar/releases/download/v0.9.0/vintar_0.9.0_Linux-64bit.tar.gz"
+      sha256 "d5d1a555c1a6b2f23fa5f4c019d75d5f0990194eca34dacc9c1f8d9bd484dbd9"
     end
   end
 
